@@ -1,97 +1,96 @@
-# ReelsMaker Pro
+# ReelsMaker
 
-Мощный инструмент для массовой обработки видео под формат Reels/TikTok/Shorts с поддержкой фильтров, субтитров и аудио-наложения.
+A powerful tool for batch-processing videos into Reels / TikTok / Shorts format, with filters, subtitles and audio overlay.
 
-## Возможности
+## Features
 
-- **Массовая обработка** — обрабатывайте несколько видео за раз
-- **Формат Reels/TikTok** — автоматическое преобразование в вертикальный формат 1080x1920
-- **Размытый фон** — заполнение черных полос размытой версией видео
-- **30+ фильтров** — цветокоррекция, VHS-эффект, виньетка, шум и многое другое
-- **Субтитры** — генерация через Whisper AI или загрузка из SRT
-- **Наложение изображений** — добавление водяных знаков, логотипов (PNG, JPG, GIF)
-- **Наложение аудио** — добавление фоновой музыки с регулировкой громкости
-- **Трансформации** — зум, скорость, отражение, обрезка черных полос
-- **Аппаратное ускорение** — поддержка NVIDIA, Intel, AMD кодеков
-- **Темная и светлая тема**
+- **Batch processing** — process several videos at once
+- **Reels / TikTok format** — automatic conversion to vertical 1080x1920
+- **Blurred background** — black bars filled with a blurred copy of the video
+- **30+ filters** — colour correction, VHS effect, vignette, noise and more
+- **Subtitles** — generated with Whisper AI, or loaded from SRT
+- **Image overlay** — watermarks and logos (PNG, JPG, GIF)
+- **Audio overlay** — background music with volume control
+- **Transforms** — zoom, speed, mirror, black-bar cropping
+- **Hardware acceleration** — NVIDIA, Intel and AMD codecs
+- **Dark and light theme**
 
-## Скриншот
+## Installation
 
-![ReelsMaker Pro](resources/screenshot.png)
-
-## Установка
-
-### Требования
+### Requirements
 - Python 3.8+
 - FFmpeg
 
-### Шаги установки
+### Steps
 
-1. Клонируйте репозиторий:
+1. Clone the repository:
 ```bash
-git clone https://github.com/Magerko/ReelsMaker-Pro.git
+git clone https://github.com/fnjlabs-arch/ReelsMaker-Pro.git
 cd ReelsMaker-Pro
 ```
 
-2. Установите зависимости:
+2. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Скачайте [FFmpeg](https://ffmpeg.org/download.html) и поместите в папку `ffmpeg/bin/` или добавьте в системный PATH.
+3. Download [FFmpeg](https://ffmpeg.org/download.html) and place it in `ffmpeg/bin/` or add it to the system PATH.
 
-4. Запустите приложение:
+4. Run the app:
 ```bash
 python main.py
 ```
 
-## Использование
+## Usage
 
-1. **Добавьте видео** — перетащите файлы или используйте кнопку "Добавить видео"
-2. **Настройте параметры** — выберите формат, фильтры, субтитры
-3. **Обработайте** — нажмите "Обработать" и выберите папку для сохранения
+1. **Add videos** — drag files in or use the "Add video" button
+2. **Adjust settings** — pick output format, filters, subtitles
+3. **Process** — click "Process" and choose an output folder
 
-### Вкладки настроек
+### Settings tabs
 
-| Вкладка | Описание |
-|---------|----------|
-| Меню | Формат вывода, кодек, предпросмотр |
-| Трансформация | Обрезка, фильтры, зум, скорость |
-| Наложение | Изображения, субтитры |
-| Аудио | Громкость, фоновая музыка |
+| Tab | Description |
+|---------|-------------|
+| Menu | Output format, codec, preview |
+| Transform | Cropping, filters, zoom, speed |
+| Overlay | Images, subtitles |
+| Audio | Volume, background music |
 
-## Поддерживаемые форматы
+## Supported formats
 
-**Входные:** MP4, MOV, AVI, MKV, FLV, WMV, GIF
+**Input:** MP4, MOV, AVI, MKV, FLV, WMV, GIF
 
-**Выходные:** Оригинальный формат или Reels/TikTok (1080x1920)
+**Output:** Original format or Reels/TikTok (1080x1920)
 
-## Зависимости
+## Dependencies
 
-- PyQt5 — графический интерфейс
-- qtawesome — иконки
-- openai-whisper — генерация субтитров
-- FFmpeg — обработка видео
+- PyQt5 — graphical interface
+- qtawesome — icons
+- faster-whisper — subtitle generation
+- FFmpeg — video processing
 
-## Структура проекта
+## Project structure
 
 ```
 reelsmaker-pro/
-├── main.py              # Точка входа
-├── requirements.txt     # Зависимости
-├── ui/                  # Интерфейс
-├── utils/               # Утилиты
-├── workers/             # Фоновая обработка
-├── resources/           # Стили, иконки
+├── main.py              # Entry point
+├── requirements.txt     # Dependencies
+├── ui/                  # Interface
+├── utils/               # Utilities
+├── workers/             # Background processing
+├── resources/           # Styles, icons, presets
 └── ffmpeg/bin/          # FFmpeg
 ```
 
-## Лицензия
+## Notes
 
-MIT License
+- The interface is currently in Russian; an English UI localisation is planned.
+- The bundled `resources/presets/` clips are sample "satisfying video" fillers used by the split-screen mode.
 
-## Автор
+## License
 
-**Telegram:** [@magerdev1](https://t.me/magerdev1) — там выходят новые программы и обновления.
+MIT License — see the LICENSE file. Original work Copyright (c) 2026 Magerko.
 
-**Поддержать разработку:** [DonatePay](https://donatepay.eu/don/34347) · [в гривнах](https://donatello.to/magerdev1)
+---
+
+Powered by SadSha

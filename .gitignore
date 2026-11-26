@@ -38,7 +38,7 @@ vendor/
 
 # Packaged output
 installer_output/
-ReelsMakerPro-windows-*.zip
+ReelsMaker-windows-*.zip
 
 # Claude
 .claude/

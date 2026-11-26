@@ -1,16 +1,16 @@
-; Installer script for ReelsMaker Pro. Build with:
+; Installer script for ReelsMaker. Build with:
 ;   ISCC.exe /DAppVersion=1.1.0 installer.iss
-; Expects a finished PyInstaller build in dist\ReelsMakerPro\.
+; Expects a finished PyInstaller build in dist\ReelsMaker\.
 
 #ifndef AppVersion
   #define AppVersion "0.0.0"
 #endif
 
-#define AppName "ReelsMaker Pro"
-#define AppShortName "ReelsMakerPro"
-#define AppPublisher "Magerko"
-#define AppURL "https://github.com/Magerko/ReelsMaker-Pro"
-#define AppExeName "ReelsMakerPro.exe"
+#define AppName "ReelsMaker"
+#define AppShortName "ReelsMaker"
+#define AppPublisher "SadSha"
+#define AppURL "https://github.com/fnjlabs-arch/ReelsMaker-Pro"
+#define AppExeName "ReelsMaker.exe"
 
 [Setup]
 ; Keep this GUID stable forever - it is how Windows recognises an upgrade of an
@@ -55,12 +55,12 @@ Name: "ukrainian"; MessagesFile: "compiler:Languages\Ukrainian.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-Source: "dist\ReelsMakerPro\{#AppExeName}"; DestDir: "{app}"; Flags: ignoreversion
-Source: "dist\ReelsMakerPro\_internal\*"; DestDir: "{app}\_internal"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "dist\ReelsMaker\{#AppExeName}"; DestDir: "{app}"; Flags: ignoreversion
+Source: "dist\ReelsMaker\_internal\*"; DestDir: "{app}\_internal"; Flags: ignoreversion recursesubdirs createallsubdirs
 ; Распознавание речи — отдельный исполняемый файл со своим набором библиотек.
 ; Без него не работают автоматические субтитры, а установщик вышел бы неполным
 ; молча: разницу видно только по размеру.
-Source: "dist\ReelsMakerPro\transcriber\*"; DestDir: "{app}\transcriber"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "dist\ReelsMaker\transcriber\*"; DestDir: "{app}\transcriber"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"; Flags: ignoreversion
 Source: "vendor\FFMPEG-LICENSE.txt"; DestDir: "{app}"; Flags: ignoreversion skipifsourcedoesntexist
 

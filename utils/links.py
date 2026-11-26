@@ -1,5 +1,7 @@
-"""Ссылки автора — в одном месте, чтобы они не разъезжались по файлам."""
+"""Branding credit — kept in one place so it doesn't drift across files.
 
-TELEGRAM = 'https://t.me/magerdev1'
-DONATE = 'https://donatepay.eu/don/34347'
-DONATE_UAH = 'https://donatello.to/magerdev1'
+The original author's personal Telegram / donation links were removed
+during the SadSha Factory clean; the footer now carries the SadSha credit.
+"""
+
+CREDIT = "Powered by SadSha"

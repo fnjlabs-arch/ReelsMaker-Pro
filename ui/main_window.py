@@ -767,13 +767,7 @@ class ProcessingWidgetContent(QWidget):
         progress_layout.addWidget(self.progress_bar, 1)
 
         self.watermark_label = QLabel()
-        self.watermark_label.setText(
-            f'Больше программ в Telegram-канале: '
-            f'<a href="{links.TELEGRAM}">@magerdev1</a>'
-            f' · <a href="{links.DONATE}">поддержать</a>'
-            f' · <a href="{links.DONATE_UAH}">в гривнах</a>')
-        self.watermark_label.setTextFormat(Qt.RichText)
-        self.watermark_label.setOpenExternalLinks(True)
+        self.watermark_label.setText(links.CREDIT)
         self.watermark_label.setAlignment(Qt.AlignCenter)
 
         bottom_controls_layout = QVBoxLayout()

@@ -54,7 +54,7 @@ def main():
     if os.path.exists(icon_path):
         app.setWindowIcon(QIcon(icon_path))
 
-    set_app_user_model_id(f'Magerko.{APP_NAME}.{APP_VERSION}')
+    set_app_user_model_id(f'SadSha.{APP_NAME}.{APP_VERSION}')
 
     if not FFMPEG_PATH_EFFECTIVE:
         logging.error("ffmpeg not found next to the application or on PATH.")
